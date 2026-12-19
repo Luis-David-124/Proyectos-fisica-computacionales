@@ -18,3 +18,7 @@ Estos datos del sistema ChapyAB se extrajeron de una simulación realizada con l
 
 ### Colaboracion
 Este proyecto fue desarrollado en colaboración con **Dana Ines Romero Bustos**. Mis principales aportaciones es centraron en **Análisis gravitacional y Simulaciones orbitales y gravitacionales**
+
+### Contactos
+* dana.romero@udea.edu.co
+* luis.betancurc@udea.edu.co
