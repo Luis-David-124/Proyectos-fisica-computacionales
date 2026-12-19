@@ -16,7 +16,7 @@ Estos datos del sistema ChapyAB se extrajeron de una simulación realizada con l
 ### Herramientas y Librerias
 * Python (Jupyter Notebook), NumPy, Matplotlib, SciPy, Pandas
 
-### Colaboracion
+### Colaboración
 Este proyecto fue desarrollado en colaboración con **Dana Ines Romero Bustos**. Mis principales aportaciones es centraron en **Análisis gravitacional y Simulaciones orbitales y gravitacionales**
 
 ### Contactos
